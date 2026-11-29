@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><style>
+body { font: 13px/1.6 -apple-system, "PingFang SC", sans-serif; background:#12131a; color:#e6e8f0; padding:20px; width:340px; }
+input { width:100%; box-sizing:border-box; background:#1b1d27; border:1px solid #2a2c3a; color:#e6e8f0; border-radius:6px; padding:6px 8px; margin:6px 0 12px; }
+button { background:#2a2c3a; color:#cfd3e2; border:0; border-radius:6px; padding:7px 12px; cursor:pointer; }
+p { color:#7f8497; }
+</style></head>
+<body>
+<h3>连接本机 vault</h3>
+<p>先跑 <code>vault serve</code>，它会打印端口和 bridge token。</p>
+<label>端口<input id="port" type="number" value="8787"></label>
+<label>Bridge token<input id="token" placeholder="vault serve 打印的那串"></label>
+<button id="save">保存</button>
+<script src="options.js"></script>
+</body>
+</html>

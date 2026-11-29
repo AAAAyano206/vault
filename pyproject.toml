@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vaultkeeper"
+version = "0.1.0"
+description = "本地密钥管家：口令、TOTP、审计日志、age 风格文件加密与 WebDAV 同步"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["password-manager", "totp", "encryption", "age", "x25519", "webdav"]
+classifiers = [
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security :: Cryptography",
+  "Topic :: Utilities",
+]
+dependencies = ["cryptography>=41"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+vault = "vaultkeeper.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vaultkeeper"]
+
+[tool.hatch.build.targets.sdist]
+include = ["vaultkeeper", "extension", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/vault"
+Repository = "https://github.com/AAAAyano206/vault"

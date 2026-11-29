@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "vault — 本地密钥管家",
+  "version": "0.1.0",
+  "description": "从本机 vault 取口令和 TOTP，不经过任何服务器。",
+  "permissions": ["storage", "clipboardWrite"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "action": { "default_popup": "popup.html", "default_title": "vault" },
+  "options_page": "options.html"
+}
