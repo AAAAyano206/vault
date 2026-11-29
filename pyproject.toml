@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "vaultkeeper"
-version = "0.1.0"
+version = "0.1.1"
 description = "本地密钥管家：口令、TOTP、审计日志、age 风格文件加密与 WebDAV 同步"
 readme = "README.md"
 requires-python = ">=3.9"

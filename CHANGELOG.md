@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.1.1 — 2026-11-29
+
+扩展契约对齐。
+
+- 新增 `tests/test_extension.py`：校验 MV3 manifest、popup 与 bridge 的接口/请求头一致、扩展默认端口与 `vault serve` 一致、`_mask` 不泄露口令
+- 39 个测试（原 35）
+- 用真实 bridge 跑通扩展会用到的请求：CORS 预检、`/api/entries`、取口令、取 TOTP、无 token 401
+
 ## v0.1.0 — 2026-11-29
 
 第一个版本。
